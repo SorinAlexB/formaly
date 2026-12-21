@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "formaly"
+version = "0.1.0"
+description = "Proves Python functions correct, then doubts its own proofs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["z3-solver"]
+
+[project.optional-dependencies]
+second-opinion = ["cvc5"]
+test = ["pytest", "cvc5"]
+
+[project.scripts]
+formaly = "formaly.cli:main"
+
+[tool.setuptools]
+packages = ["formaly"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
