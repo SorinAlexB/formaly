@@ -46,7 +46,8 @@ list*. Most verifiers stop at "proved". Formaly shows you the hole.
 [When it gets stuck](#when-it-gets-stuck) ·
 [Development](#development) ·
 [Related work](#related-work) ·
-[Glossary](#glossary)
+[Glossary](#glossary) ·
+[License](#license)
 
 ## Why
 
@@ -546,3 +547,7 @@ output, so they stay true.
 - **Solver:** a program (here Z3) that decides whether a formula can be false.
 - **Counterexample:** an input for which a promise is broken.
 - **Sound:** never says `PROVED` about something false.
+
+## License
+
+[MIT](LICENSE)
